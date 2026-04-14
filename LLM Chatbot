@@ -1,0 +1,20 @@
+Interactive LLM Project (The Chatbot)
+The first script we made just sent one rigid message and exited. To understand why we use LLMs, we need interaction. We use LLMs because they can understand context, remember conversation history, and dynamically reason through problems rather than just responding with pre-defined code.
+I have created a new file for you in the same folder: ~/.gemini/antigravity/scratch/llm-basics/chatbot.js.
+This project builds a live, interactive terminal chatbot. It proves how LLMs can hold a conversation memory.
+
+How to run and test it:
+Make sure you placed your free API key in the ~/.gemini/antigravity/scratch/llm-basics/.env file.
+
+Open your terminal and run this command:
+bash
+node /Users/tejaswi/.gemini/antigravity/scratch/llm-basics/chatbot.js
+Your terminal will turn into a live chat session! You can type a message, hit Enter, and the LLM will reply in real-time. Type exit to close it.
+
+
+Why do we use LLMs in Software?
+Instead of forcing users to navigate complex menus or click buttons, LLMs let us build apps where:
+
+Unstructured Data Processing: You can pass an LLM a chaotic 10-page unsorted PDF, and ask it to output a perfectly formatted JSON data object.
+Natural Interfaces: A user can type "Show me the sales report from last Tuesday" instead of needing to learn a complex SQL dashboard.
+Dynamic Reasoning: Normal code says if (X) do Y. LLM code says "Look at X, think about the easiest way to solve it, and then do Y." It allows applications to handle edge cases that the developer didn't specifically code for.
